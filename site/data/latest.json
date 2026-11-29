@@ -1,6 +1,6 @@
 {
   "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election",
-  "fetched_at": "2026-11-28T15:33:07+00:00",
+  "fetched_at": "2026-11-29T15:35:12+00:00",
   "graph": {
     "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Scotland-only_UK_general_election_opinion_polling_%28post-2024%29.svg/960px-Scotland-only_UK_general_election_opinion_polling_%28post-2024%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     "local_path": "assets/graph-latest.png",
@@ -54,7 +54,7 @@
         "Ref | Unnamed: 7_level_1": "20%",
         "LD | Unnamed: 8_level_1": "8%",
         "Grn | Unnamed: 9_level_1": "9%",
-        "SNP | Unnamed: 10_level_1": "3%",
+        "SNP | Unnamed: 10_level_1": "2%",
         "PC | Unnamed: 11_level_1": "1%",
         "RB | Unnamed: 12_level_1": "4%",
         "Others | Others": "2%",
@@ -74,7 +74,7 @@
         "SNP | Unnamed: 10_level_1": "2%",
         "PC | Unnamed: 11_level_1": "1%",
         "RB | Unnamed: 12_level_1": "4%",
-        "Others | Others": "2% YP 0% Other 2%",
+        "Others | Others": "2%",
         "Lead | Lead": "3"
       },
       {
@@ -176,7 +176,7 @@
         "SNP | Unnamed: 10_level_1": "3%",
         "PC | Unnamed: 11_level_1": "1%",
         "RB | Unnamed: 12_level_1": "3%",
-        "Others | Others": "2% YP 0% Other 2%",
+        "Others | Others": "2%",
         "Lead | Lead": "4"
       },
       {
