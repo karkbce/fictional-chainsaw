@@ -1,6 +1,6 @@
 {
   "source_url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election",
-  "fetched_at": "2026-12-24T13:55:52+00:00",
+  "fetched_at": "2026-12-25T13:50:24+00:00",
   "graph": {
     "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Scotland-only_UK_general_election_opinion_polling_%28post-2024%29.svg/960px-Scotland-only_UK_general_election_opinion_polling_%28post-2024%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     "local_path": "assets/graph-latest.png",
@@ -27,8 +27,25 @@
     ],
     "rows": [
       {
+        "Date(s) conducted | Date(s) conducted": "23 Dec",
+        "Pollster | Pollster": "Find Out Now[2]",
+        "Client | Client": "",
+        "Area | Area": "GB",
+        "Sample size | Sample size": "3017",
+        "Lab | Unnamed: 5_level_1": "27%",
+        "Con | Unnamed: 6_level_1": "21%",
+        "Ref | Unnamed: 7_level_1": "22%",
+        "LD | Unnamed: 8_level_1": "10%",
+        "Grn | Unnamed: 9_level_1": "11%",
+        "SNP | Unnamed: 10_level_1": "3%",
+        "PC | Unnamed: 11_level_1": "1%",
+        "RB | Unnamed: 12_level_1": "—",
+        "Others | Others": "6%",
+        "Lead | Lead": "5"
+      },
+      {
         "Date(s) conducted | Date(s) conducted": "18–22 Dec",
-        "Pollster | Pollster": "Survation[2]",
+        "Pollster | Pollster": "Survation[3]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "2006",
@@ -45,7 +62,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "20–21 Dec",
-        "Pollster | Pollster": "YouGov[3]",
+        "Pollster | Pollster": "YouGov[4]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2081",
@@ -62,7 +79,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "18–21 Dec",
-        "Pollster | Pollster": "More in Common[4]",
+        "Pollster | Pollster": "More in Common[5]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2150",
@@ -79,7 +96,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "16–17 Dec",
-        "Pollster | Pollster": "Find Out Now[5]",
+        "Pollster | Pollster": "Find Out Now[6]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2813",
@@ -96,7 +113,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "11–15 Dec",
-        "Pollster | Pollster": "More in Common[6]",
+        "Pollster | Pollster": "More in Common[7]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2303",
@@ -113,7 +130,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "13–14 Dec",
-        "Pollster | Pollster": "YouGov[7]",
+        "Pollster | Pollster": "YouGov[8]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2262",
@@ -130,7 +147,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "9–11 Dec",
-        "Pollster | Pollster": "Opinium[8]",
+        "Pollster | Pollster": "Opinium[9]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "1552",
@@ -147,7 +164,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "9–10 Dec",
-        "Pollster | Pollster": "Find Out Now[9]",
+        "Pollster | Pollster": "Find Out Now[10]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2813",
@@ -164,7 +181,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "8–10 Dec",
-        "Pollster | Pollster": "Survation[10]",
+        "Pollster | Pollster": "Survation[11]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1998",
@@ -181,7 +198,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "3–10 Dec",
-        "Pollster | Pollster": "Ipsos[11]",
+        "Pollster | Pollster": "Ipsos[12]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1460",
@@ -198,7 +215,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "1–10 Dec",
-        "Pollster | Pollster": "Trajectory Partnership[12]",
+        "Pollster | Pollster": "Trajectory Partnership[13]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1461",
@@ -215,7 +232,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4–8 Dec",
-        "Pollster | Pollster": "More in Common[13]",
+        "Pollster | Pollster": "More in Common[14]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2052",
@@ -232,7 +249,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "6–7 Dec",
-        "Pollster | Pollster": "YouGov[14]",
+        "Pollster | Pollster": "YouGov[15]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2221",
@@ -249,7 +266,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "3–7 Dec",
-        "Pollster | Pollster": "Lord Ashcroft Polls[15][b][c]",
+        "Pollster | Pollster": "Lord Ashcroft Polls[16][b][c]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "5039",
@@ -266,7 +283,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4–6 Dec",
-        "Pollster | Pollster": "Freshwater Strategy[16]",
+        "Pollster | Pollster": "Freshwater Strategy[17]",
         "Client | Client": "City AM",
         "Area | Area": "GB",
         "Sample size | Sample size": "1588",
@@ -283,7 +300,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "2–3 Dec",
-        "Pollster | Pollster": "Find Out Now[17]",
+        "Pollster | Pollster": "Find Out Now[18]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2550",
@@ -300,7 +317,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "1–2 Dec",
-        "Pollster | Pollster": "Prolific[18]",
+        "Pollster | Pollster": "Prolific[19]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1508",
@@ -317,7 +334,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "27 Nov – 1 Dec",
-        "Pollster | Pollster": "More in Common[19]",
+        "Pollster | Pollster": "More in Common[20]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2108",
@@ -334,7 +351,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "29–30 Nov",
-        "Pollster | Pollster": "YouGov[20]",
+        "Pollster | Pollster": "YouGov[21]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2255",
@@ -351,7 +368,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "27–30 Nov",
-        "Pollster | Pollster": "Deltapoll[21]",
+        "Pollster | Pollster": "Deltapoll[22]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2076",
@@ -368,7 +385,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "26–27 Nov",
-        "Pollster | Pollster": "Survation[22]",
+        "Pollster | Pollster": "Survation[23]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "2009",
@@ -385,7 +402,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25–26 Nov",
-        "Pollster | Pollster": "Find Out Now[23]",
+        "Pollster | Pollster": "Find Out Now[24]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2874",
@@ -402,7 +419,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "24–26 Nov",
-        "Pollster | Pollster": "BMG Research[24]",
+        "Pollster | Pollster": "BMG Research[25]",
         "Client | Client": "The i Paper",
         "Area | Area": "GB",
         "Sample size | Sample size": "1504",
@@ -419,7 +436,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "22–23 Nov",
-        "Pollster | Pollster": "YouGov[25]",
+        "Pollster | Pollster": "YouGov[26]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2246",
@@ -436,7 +453,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "20–23 Nov",
-        "Pollster | Pollster": "More in Common[26]",
+        "Pollster | Pollster": "More in Common[27]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2533",
@@ -453,7 +470,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "20–23 Nov",
-        "Pollster | Pollster": "Deltapoll[27]",
+        "Pollster | Pollster": "Deltapoll[28]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1933",
@@ -470,7 +487,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "18–21 Nov",
-        "Pollster | Pollster": "Survation[28]",
+        "Pollster | Pollster": "Survation[29]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1663",
@@ -487,7 +504,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "18–20 Nov",
-        "Pollster | Pollster": "Opinium[29]",
+        "Pollster | Pollster": "Opinium[30]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -504,7 +521,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "18–19 Nov",
-        "Pollster | Pollster": "Find Out Now[30]",
+        "Pollster | Pollster": "Find Out Now[31]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2941",
@@ -521,7 +538,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "15–16 Nov",
-        "Pollster | Pollster": "YouGov[31]",
+        "Pollster | Pollster": "YouGov[32]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2252",
@@ -538,7 +555,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "13–16 Nov",
-        "Pollster | Pollster": "Deltapoll[32]",
+        "Pollster | Pollster": "Deltapoll[33]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2026",
@@ -555,7 +572,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "13–15 Nov",
-        "Pollster | Pollster": "More in Common[33]",
+        "Pollster | Pollster": "More in Common[34]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2134",
@@ -572,7 +589,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "11–12 Nov",
-        "Pollster | Pollster": "Find Out Now[34]",
+        "Pollster | Pollster": "Find Out Now[35]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2641",
@@ -589,7 +606,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "11–12 Nov",
-        "Pollster | Pollster": "Survation[35]",
+        "Pollster | Pollster": "Survation[36]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "2005",
@@ -606,7 +623,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "3–12 Nov",
-        "Pollster | Pollster": "Trajectory Partnership[36]",
+        "Pollster | Pollster": "Trajectory Partnership[37]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1264",
@@ -623,7 +640,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "8–9 Nov",
-        "Pollster | Pollster": "YouGov[37]",
+        "Pollster | Pollster": "YouGov[38]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2437",
@@ -640,7 +657,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "6–9 Nov",
-        "Pollster | Pollster": "More in Common[38]",
+        "Pollster | Pollster": "More in Common[39]",
         "Client | Client": "The Daily Telegraph",
         "Area | Area": "GB",
         "Sample size | Sample size": "2013",
@@ -657,7 +674,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "6–9 Nov",
-        "Pollster | Pollster": "Deltapoll[39]",
+        "Pollster | Pollster": "Deltapoll[40]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2023",
@@ -674,7 +691,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4–6 Nov",
-        "Pollster | Pollster": "Opinium[40]",
+        "Pollster | Pollster": "Opinium[41]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -691,7 +708,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4 Nov",
-        "Pollster | Pollster": "Find Out Now[41]",
+        "Pollster | Pollster": "Find Out Now[42]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2406",
@@ -708,7 +725,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "1–2 Nov",
-        "Pollster | Pollster": "YouGov[42]",
+        "Pollster | Pollster": "YouGov[43]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2355",
@@ -725,7 +742,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "30 Oct – 2 Nov",
-        "Pollster | Pollster": "Deltapoll[43]",
+        "Pollster | Pollster": "Deltapoll[44]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2215",
@@ -742,7 +759,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "29 Oct – 2 Nov",
-        "Pollster | Pollster": "Lord Ashcroft Polls[44][b][c]",
+        "Pollster | Pollster": "Lord Ashcroft Polls[45][b][c]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "5253",
@@ -759,7 +776,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "31 Oct – 1 Nov",
-        "Pollster | Pollster": "More in Common[45]",
+        "Pollster | Pollster": "More in Common[46]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2602",
@@ -776,7 +793,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "30 Oct – 1 Nov",
-        "Pollster | Pollster": "Freshwater Strategy[46]",
+        "Pollster | Pollster": "Freshwater Strategy[47]",
         "Client | Client": "City AM",
         "Area | Area": "GB",
         "Sample size | Sample size": "1219",
@@ -793,7 +810,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "28–30 Oct",
-        "Pollster | Pollster": "Opinium[47]",
+        "Pollster | Pollster": "Opinium[48]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "1523",
@@ -810,7 +827,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "28–29 Oct",
-        "Pollster | Pollster": "Find Out Now[48]",
+        "Pollster | Pollster": "Find Out Now[49]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2514",
@@ -827,7 +844,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "28–29 Oct",
-        "Pollster | Pollster": "BMG Research[49]",
+        "Pollster | Pollster": "BMG Research[50]",
         "Client | Client": "The i Paper",
         "Area | Area": "GB",
         "Sample size | Sample size": "1529",
@@ -844,7 +861,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25–26 Oct",
-        "Pollster | Pollster": "YouGov[50]",
+        "Pollster | Pollster": "YouGov[51]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2271",
@@ -861,7 +878,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "23–26 Oct",
-        "Pollster | Pollster": "More in Common[51]",
+        "Pollster | Pollster": "More in Common[52]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "3286",
@@ -878,7 +895,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "23–26 Oct",
-        "Pollster | Pollster": "Deltapoll[52]",
+        "Pollster | Pollster": "Deltapoll[53]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1932",
@@ -895,7 +912,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "21–23 Oct",
-        "Pollster | Pollster": "Opinium[53]",
+        "Pollster | Pollster": "Opinium[54]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -912,7 +929,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "21–22 Oct",
-        "Pollster | Pollster": "Find Out Now[54]",
+        "Pollster | Pollster": "Find Out Now[55]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2381",
@@ -929,7 +946,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "15–22 Oct",
-        "Pollster | Pollster": "Ipsos[55]",
+        "Pollster | Pollster": "Ipsos[56]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1100",
@@ -946,7 +963,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "18–19 Oct",
-        "Pollster | Pollster": "YouGov[56]",
+        "Pollster | Pollster": "YouGov[57]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2520",
@@ -963,7 +980,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "16–19 Oct",
-        "Pollster | Pollster": "Deltapoll[57]",
+        "Pollster | Pollster": "Deltapoll[58]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2092",
@@ -980,7 +997,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "16–19 Oct",
-        "Pollster | Pollster": "More in Common[58]",
+        "Pollster | Pollster": "More in Common[59]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "3069",
@@ -997,7 +1014,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "14 Oct",
-        "Pollster | Pollster": "Find Out Now[59]",
+        "Pollster | Pollster": "Find Out Now[60]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2482",
@@ -1014,7 +1031,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "5–14 Oct",
-        "Pollster | Pollster": "Trajectory Partnership[60]",
+        "Pollster | Pollster": "Trajectory Partnership[61]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1473",
@@ -1031,7 +1048,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "11–12 Oct",
-        "Pollster | Pollster": "YouGov[61]",
+        "Pollster | Pollster": "YouGov[62]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2393",
@@ -1048,7 +1065,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "9–12 Oct",
-        "Pollster | Pollster": "More in Common[62]",
+        "Pollster | Pollster": "More in Common[63]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2101",
@@ -1065,7 +1082,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "22 Sep – 12 Oct",
-        "Pollster | Pollster": "Find Out Now/Electoral Calculus (MRP)[63]",
+        "Pollster | Pollster": "Find Out Now/Electoral Calculus (MRP)[64]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "10684",
@@ -1082,7 +1099,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "9–11 Oct",
-        "Pollster | Pollster": "Freshwater Strategy[64]",
+        "Pollster | Pollster": "Freshwater Strategy[65]",
         "Client | Client": "City AM",
         "Area | Area": "GB",
         "Sample size | Sample size": "1235",
@@ -1099,7 +1116,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "7–9 Oct",
-        "Pollster | Pollster": "Opinium[65]",
+        "Pollster | Pollster": "Opinium[66]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -1133,7 +1150,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "7 Oct",
-        "Pollster | Pollster": "Find Out Now[66]",
+        "Pollster | Pollster": "Find Out Now[67]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2590",
@@ -1150,7 +1167,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4–5 Oct",
-        "Pollster | Pollster": "YouGov[67]",
+        "Pollster | Pollster": "YouGov[68]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2312",
@@ -1167,7 +1184,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "3–5 Oct",
-        "Pollster | Pollster": "More in Common[68]",
+        "Pollster | Pollster": "More in Common[69]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2088",
@@ -1184,7 +1201,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "2–5 Oct",
-        "Pollster | Pollster": "Survation[69]",
+        "Pollster | Pollster": "Survation[70]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1669",
@@ -1201,7 +1218,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "30 Sep – 2 Oct",
-        "Pollster | Pollster": "Opinium[70]",
+        "Pollster | Pollster": "Opinium[71]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "1552",
@@ -1218,7 +1235,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25 Sep – 2 Oct",
-        "Pollster | Pollster": "Find Out Now/Electoral Calculus (MRP)[71]",
+        "Pollster | Pollster": "Find Out Now/Electoral Calculus (MRP)[72]",
         "Client | Client": "PLMR",
         "Area | Area": "GB",
         "Sample size | Sample size": "6600",
@@ -1235,7 +1252,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "30 Sep",
-        "Pollster | Pollster": "Find Out Now[72]",
+        "Pollster | Pollster": "Find Out Now[73]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2607",
@@ -1252,7 +1269,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "29 Sep",
-        "Pollster | Pollster": "Survation[73]",
+        "Pollster | Pollster": "Survation[74]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1548",
@@ -1269,7 +1286,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25–29 Sep",
-        "Pollster | Pollster": "More in Common[74]",
+        "Pollster | Pollster": "More in Common[75]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2041",
@@ -1286,7 +1303,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "27–28 Sep",
-        "Pollster | Pollster": "YouGov[75]",
+        "Pollster | Pollster": "YouGov[76]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2310",
@@ -1303,7 +1320,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "24–28 Sep",
-        "Pollster | Pollster": "Lord Ashcroft Polls[76][b][c]",
+        "Pollster | Pollster": "Lord Ashcroft Polls[77][b][c]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "5039",
@@ -1320,7 +1337,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "23–25 Sep",
-        "Pollster | Pollster": "Opinium[77]",
+        "Pollster | Pollster": "Opinium[78]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -1337,7 +1354,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "23–24 Sep",
-        "Pollster | Pollster": "BMG Research[78]",
+        "Pollster | Pollster": "BMG Research[79]",
         "Client | Client": "The i Paper",
         "Area | Area": "GB",
         "Sample size | Sample size": "1515",
@@ -1354,7 +1371,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "23 Sep",
-        "Pollster | Pollster": "Find Out Now[79]",
+        "Pollster | Pollster": "Find Out Now[80]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2559",
@@ -1371,7 +1388,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "22–23 Sep",
-        "Pollster | Pollster": "Survation[80]",
+        "Pollster | Pollster": "Survation[81]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1224",
@@ -1388,7 +1405,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "20–21 Sep",
-        "Pollster | Pollster": "YouGov[81]",
+        "Pollster | Pollster": "YouGov[82]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2286",
@@ -1405,7 +1422,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "18–21 Sep",
-        "Pollster | Pollster": "More in Common[82]",
+        "Pollster | Pollster": "More in Common[83]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2113",
@@ -1422,7 +1439,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "21 Aug – 21 Sep",
-        "Pollster | Pollster": "More in Common (MRP)[83]",
+        "Pollster | Pollster": "More in Common (MRP)[84]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "15765",
@@ -1439,7 +1456,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "16–18 Sep",
-        "Pollster | Pollster": "Opinium[84]",
+        "Pollster | Pollster": "Opinium[85]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -1456,7 +1473,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "23 Aug – 18 Sep",
-        "Pollster | Pollster": "YouGov (MRP)[85]",
+        "Pollster | Pollster": "YouGov (MRP)[86]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "16758",
@@ -1473,7 +1490,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "16 Sep",
-        "Pollster | Pollster": "Find Out Now[86]",
+        "Pollster | Pollster": "Find Out Now[87]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2621",
@@ -1490,7 +1507,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "7–16 Sep",
-        "Pollster | Pollster": "Trajectory Partnership[87]",
+        "Pollster | Pollster": "Trajectory Partnership[88]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1460",
@@ -1507,7 +1524,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "11–15 Sep",
-        "Pollster | Pollster": "More in Common[88]",
+        "Pollster | Pollster": "More in Common[89]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2038",
@@ -1524,7 +1541,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "10–15 Sep",
-        "Pollster | Pollster": "Ipsos[89]",
+        "Pollster | Pollster": "Ipsos[90]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1033",
@@ -1541,7 +1558,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "13–14 Sep",
-        "Pollster | Pollster": "YouGov[90]",
+        "Pollster | Pollster": "YouGov[91]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2149",
@@ -1558,7 +1575,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "11–14 Sep",
-        "Pollster | Pollster": "Deltapoll[91]",
+        "Pollster | Pollster": "Deltapoll[92]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2056",
@@ -1575,7 +1592,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "9–11 Sep",
-        "Pollster | Pollster": "Opinium[92]",
+        "Pollster | Pollster": "Opinium[93]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -1592,7 +1609,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4–11 Sep",
-        "Pollster | Pollster": "Find Out Now/Electoral Calculus (MRP)[93]",
+        "Pollster | Pollster": "Find Out Now/Electoral Calculus (MRP)[94]",
         "Client | Client": "Restore Britain",
         "Area | Area": "GB",
         "Sample size | Sample size": "5500",
@@ -1609,7 +1626,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "9–10 Sep",
-        "Pollster | Pollster": "Survation[94]",
+        "Pollster | Pollster": "Survation[95]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "2043",
@@ -1626,7 +1643,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "9 Sep",
-        "Pollster | Pollster": "Find Out Now[95]",
+        "Pollster | Pollster": "Find Out Now[96]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2565",
@@ -1643,7 +1660,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "6–7 Sep",
-        "Pollster | Pollster": "YouGov[96]",
+        "Pollster | Pollster": "YouGov[97]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2371",
@@ -1660,7 +1677,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4–6 Sep",
-        "Pollster | Pollster": "Freshwater Strategy[97]",
+        "Pollster | Pollster": "Freshwater Strategy[98]",
         "Client | Client": "City AM",
         "Area | Area": "GB",
         "Sample size | Sample size": "1249",
@@ -1677,7 +1694,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4–6 Sep",
-        "Pollster | Pollster": "More in Common[98]",
+        "Pollster | Pollster": "More in Common[99]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2130",
@@ -1694,7 +1711,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "2–4 Sep",
-        "Pollster | Pollster": "Opinium[99]",
+        "Pollster | Pollster": "Opinium[100]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2003",
@@ -1711,7 +1728,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "20 Aug – 4 Sep",
-        "Pollster | Pollster": "Survation (MRP)[100]",
+        "Pollster | Pollster": "Survation (MRP)[101]",
         "Client | Client": "38 Degrees",
         "Area | Area": "GB",
         "Sample size | Sample size": "8124",
@@ -1728,7 +1745,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "2 Sep",
-        "Pollster | Pollster": "Find Out Now[101]",
+        "Pollster | Pollster": "Find Out Now[102]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2280",
@@ -1745,7 +1762,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "31 Aug – 1 Sep",
-        "Pollster | Pollster": "YouGov[102]",
+        "Pollster | Pollster": "YouGov[103]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2244",
@@ -1762,7 +1779,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "27 Aug – 1 Sep",
-        "Pollster | Pollster": "Lord Ashcroft Polls[103][b][c]",
+        "Pollster | Pollster": "Lord Ashcroft Polls[104][b][c]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "5063",
@@ -1779,7 +1796,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "28–31 Aug",
-        "Pollster | Pollster": "More in Common[104]",
+        "Pollster | Pollster": "More in Common[105]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2522",
@@ -1796,7 +1813,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "26–28 Aug",
-        "Pollster | Pollster": "Opinium[105]",
+        "Pollster | Pollster": "Opinium[106]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2003",
@@ -1813,7 +1830,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "26–28 Aug",
-        "Pollster | Pollster": "Survation[106]",
+        "Pollster | Pollster": "Survation[107]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "2149",
@@ -1830,7 +1847,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "26 Aug",
-        "Pollster | Pollster": "Find Out Now[107]",
+        "Pollster | Pollster": "Find Out Now[108]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2295",
@@ -1847,7 +1864,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25–26 Aug",
-        "Pollster | Pollster": "BMG Research[108]",
+        "Pollster | Pollster": "BMG Research[109]",
         "Client | Client": "The i Paper",
         "Area | Area": "GB",
         "Sample size | Sample size": "1579",
@@ -1864,7 +1881,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "23–24 Aug",
-        "Pollster | Pollster": "YouGov[109]",
+        "Pollster | Pollster": "YouGov[110]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2380",
@@ -1881,7 +1898,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "21–24 Aug",
-        "Pollster | Pollster": "Deltapoll[110]",
+        "Pollster | Pollster": "Deltapoll[111]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2022",
@@ -1898,7 +1915,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "21–23 Aug",
-        "Pollster | Pollster": "More in Common[111]",
+        "Pollster | Pollster": "More in Common[112]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "3140",
@@ -1915,7 +1932,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "19 Aug",
-        "Pollster | Pollster": "Find Out Now[112]",
+        "Pollster | Pollster": "Find Out Now[113]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2287",
@@ -1932,7 +1949,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "18 Aug",
-        "Pollster | Pollster": "Survation[113]",
+        "Pollster | Pollster": "Survation[114]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "2013",
@@ -1949,7 +1966,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "16–17 Aug",
-        "Pollster | Pollster": "YouGov[114]",
+        "Pollster | Pollster": "YouGov[115]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2441",
@@ -1966,7 +1983,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "14–17 Aug",
-        "Pollster | Pollster": "Deltapoll[115]",
+        "Pollster | Pollster": "Deltapoll[116]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2017",
@@ -1983,7 +2000,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "14–17 Aug",
-        "Pollster | Pollster": "More in Common[116]",
+        "Pollster | Pollster": "More in Common[117]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2055",
@@ -2000,7 +2017,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "12–14 Aug",
-        "Pollster | Pollster": "Opinium[117]",
+        "Pollster | Pollster": "Opinium[118]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -2034,7 +2051,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "10–13 Aug",
-        "Pollster | Pollster": "Survation[118]",
+        "Pollster | Pollster": "Survation[119]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "2004",
@@ -2051,7 +2068,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "12 Aug",
-        "Pollster | Pollster": "Find Out Now[119]",
+        "Pollster | Pollster": "Find Out Now[120]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2417",
@@ -2068,7 +2085,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "5–12 Aug",
-        "Pollster | Pollster": "Trajectory Partnership[120]",
+        "Pollster | Pollster": "Trajectory Partnership[121]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1462",
@@ -2085,7 +2102,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "8–11 Aug",
-        "Pollster | Pollster": "JL Partners[121][c]",
+        "Pollster | Pollster": "JL Partners[122][c]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2017",
@@ -2102,7 +2119,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "9–10 Aug",
-        "Pollster | Pollster": "YouGov[122]",
+        "Pollster | Pollster": "YouGov[123]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2417",
@@ -2119,7 +2136,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "7–10 Aug",
-        "Pollster | Pollster": "More in Common[123]",
+        "Pollster | Pollster": "More in Common[124]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2128",
@@ -2136,7 +2153,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "7–10 Aug",
-        "Pollster | Pollster": "Freshwater Strategy[124]",
+        "Pollster | Pollster": "Freshwater Strategy[125]",
         "Client | Client": "City AM",
         "Area | Area": "GB",
         "Sample size | Sample size": "1248",
@@ -2153,7 +2170,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "5–7 Aug",
-        "Pollster | Pollster": "Opinium[125]",
+        "Pollster | Pollster": "Opinium[126]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -2170,7 +2187,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "5 Aug",
-        "Pollster | Pollster": "Find Out Now[126]",
+        "Pollster | Pollster": "Find Out Now[127]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2225",
@@ -2187,7 +2204,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "30 Jul – 4 Aug",
-        "Pollster | Pollster": "Ipsos[127]",
+        "Pollster | Pollster": "Ipsos[128]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1033",
@@ -2204,7 +2221,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "2–3 Aug",
-        "Pollster | Pollster": "YouGov[128]",
+        "Pollster | Pollster": "YouGov[129]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2300",
@@ -2221,7 +2238,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "1–3 Aug",
-        "Pollster | Pollster": "JL Partners[129][c]",
+        "Pollster | Pollster": "JL Partners[130][c]",
         "Client | Client": "Bloomberg News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2048",
@@ -2238,7 +2255,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "30 Jul – 3 Aug",
-        "Pollster | Pollster": "Lord Ashcroft Polls[130][b][c]",
+        "Pollster | Pollster": "Lord Ashcroft Polls[131][b][c]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "5303",
@@ -2255,7 +2272,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "31 Jul – 2 Aug",
-        "Pollster | Pollster": "More in Common[131]",
+        "Pollster | Pollster": "More in Common[132]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "3334",
@@ -2272,7 +2289,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "29–31 Jul",
-        "Pollster | Pollster": "Opinium[132]",
+        "Pollster | Pollster": "Opinium[133]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -2289,7 +2306,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "28–29 Jul",
-        "Pollster | Pollster": "BMG Research[133]",
+        "Pollster | Pollster": "BMG Research[134]",
         "Client | Client": "The i Paper",
         "Area | Area": "GB",
         "Sample size | Sample size": "974",
@@ -2306,7 +2323,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25–30 Jul",
-        "Pollster | Pollster": "Convergent Opinion (MRP)[134]",
+        "Pollster | Pollster": "Convergent Opinion (MRP)[135]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "10919",
@@ -2323,7 +2340,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "29 Jul",
-        "Pollster | Pollster": "Find Out Now[135]",
+        "Pollster | Pollster": "Find Out Now[136]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2225",
@@ -2340,7 +2357,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "26–27 Jul",
-        "Pollster | Pollster": "YouGov[136]",
+        "Pollster | Pollster": "YouGov[137]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2328",
@@ -2357,7 +2374,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25–27 Jul",
-        "Pollster | Pollster": "Survation[137]",
+        "Pollster | Pollster": "Survation[138]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1012",
@@ -2374,7 +2391,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "24–27 Jul",
-        "Pollster | Pollster": "More in Common[138]",
+        "Pollster | Pollster": "More in Common[139]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2061",
@@ -2391,7 +2408,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "24–27 Jul",
-        "Pollster | Pollster": "Deltapoll[139]",
+        "Pollster | Pollster": "Deltapoll[140]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2021",
@@ -2408,7 +2425,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "22–24 Jul",
-        "Pollster | Pollster": "Survation[140]",
+        "Pollster | Pollster": "Survation[141]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1021",
@@ -2425,7 +2442,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "22–23 Jul",
-        "Pollster | Pollster": "YouGov[141]",
+        "Pollster | Pollster": "YouGov[142]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2262",
@@ -2442,7 +2459,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "22 Jul",
-        "Pollster | Pollster": "Find Out Now[142]",
+        "Pollster | Pollster": "Find Out Now[143]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2385",
@@ -2459,7 +2476,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "21–22 Jul",
-        "Pollster | Pollster": "More in Common[143]",
+        "Pollster | Pollster": "More in Common[144]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "3118",
@@ -2476,7 +2493,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "19–20 Jul",
-        "Pollster | Pollster": "YouGov[144]",
+        "Pollster | Pollster": "YouGov[145]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2325",
@@ -2493,7 +2510,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "17–20 Jul",
-        "Pollster | Pollster": "Deltapoll[145]",
+        "Pollster | Pollster": "Deltapoll[146]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2027",
@@ -2527,7 +2544,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "15–17 Jul",
-        "Pollster | Pollster": "Opinium[146]",
+        "Pollster | Pollster": "Opinium[147]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -2544,7 +2561,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "7–16 Jul",
-        "Pollster | Pollster": "Trajectory Partnership[147]",
+        "Pollster | Pollster": "Trajectory Partnership[148]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1458",
@@ -2561,7 +2578,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "15 Jul",
-        "Pollster | Pollster": "Find Out Now[148]",
+        "Pollster | Pollster": "Find Out Now[149]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2398",
@@ -2578,7 +2595,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "10–14 Jul",
-        "Pollster | Pollster": "Survation[149]",
+        "Pollster | Pollster": "Survation[150]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1743",
@@ -2595,7 +2612,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "12–13 Jul",
-        "Pollster | Pollster": "YouGov[150]",
+        "Pollster | Pollster": "YouGov[151]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2334",
@@ -2612,7 +2629,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "10–13 Jul",
-        "Pollster | Pollster": "More in Common[151]",
+        "Pollster | Pollster": "More in Common[152]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2198",
@@ -2629,7 +2646,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "7–10 Jul",
-        "Pollster | Pollster": "Opinium[152]",
+        "Pollster | Pollster": "Opinium[153]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -2646,7 +2663,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "8–9 Jul",
-        "Pollster | Pollster": "Find Out Now[153]",
+        "Pollster | Pollster": "Find Out Now[154]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2076",
@@ -2663,7 +2680,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "5–6 Jul",
-        "Pollster | Pollster": "YouGov[154]",
+        "Pollster | Pollster": "YouGov[155]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2285",
@@ -2680,7 +2697,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "3–6 Jul",
-        "Pollster | Pollster": "More in Common[155][c]",
+        "Pollster | Pollster": "More in Common[156][c]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2119",
@@ -2697,7 +2714,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "3–5 Jul",
-        "Pollster | Pollster": "Freshwater Strategy[156]",
+        "Pollster | Pollster": "Freshwater Strategy[157]",
         "Client | Client": "City AM",
         "Area | Area": "GB",
         "Sample size | Sample size": "1240",
@@ -2714,7 +2731,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "1–3 Jul",
-        "Pollster | Pollster": "Opinium[157]",
+        "Pollster | Pollster": "Opinium[158]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -2731,7 +2748,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "1–2 Jul",
-        "Pollster | Pollster": "Find Out Now[158]",
+        "Pollster | Pollster": "Find Out Now[159]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2002",
@@ -2748,7 +2765,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25–30 Jun",
-        "Pollster | Pollster": "Ipsos[159]",
+        "Pollster | Pollster": "Ipsos[160]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1045",
@@ -2765,7 +2782,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "23–30 Jun",
-        "Pollster | Pollster": "Find Out Now/Electoral Calculus[160] (MRP)",
+        "Pollster | Pollster": "Find Out Now/Electoral Calculus[161] (MRP)",
         "Client | Client": "PLMR",
         "Area | Area": "GB",
         "Sample size | Sample size": "5545",
@@ -2782,7 +2799,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "28–29 Jun",
-        "Pollster | Pollster": "YouGov[161]",
+        "Pollster | Pollster": "YouGov[162]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2437",
@@ -2799,7 +2816,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25–29 Jun",
-        "Pollster | Pollster": "Survation[162]",
+        "Pollster | Pollster": "Survation[163]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "2041",
@@ -2816,7 +2833,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25–29 Jun",
-        "Pollster | Pollster": "Lord Ashcroft Polls[163][b][c]",
+        "Pollster | Pollster": "Lord Ashcroft Polls[164][b][c]",
         "Client | Client": "Mail on Sunday",
         "Area | Area": "GB",
         "Sample size | Sample size": "5064",
@@ -2833,7 +2850,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "26–28 Jun",
-        "Pollster | Pollster": "More in Common[164]",
+        "Pollster | Pollster": "More in Common[165]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2852",
@@ -2850,7 +2867,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "5–28 Jun",
-        "Pollster | Pollster": "More in Common (MRP)[165]",
+        "Pollster | Pollster": "More in Common (MRP)[166]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "14358",
@@ -2867,7 +2884,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "26 Jun",
-        "Pollster | Pollster": "Find Out Now[166]",
+        "Pollster | Pollster": "Find Out Now[167]",
         "Client | Client": "Mail on Sunday",
         "Area | Area": "GB",
         "Sample size | Sample size": "2240",
@@ -2884,7 +2901,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "24–26 Jun",
-        "Pollster | Pollster": "Opinium[167]",
+        "Pollster | Pollster": "Opinium[168]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -2901,7 +2918,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "24–25 Jun",
-        "Pollster | Pollster": "Find Out Now[168]",
+        "Pollster | Pollster": "Find Out Now[169]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2140",
@@ -2918,7 +2935,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "23–24 Jun",
-        "Pollster | Pollster": "BMG Research[169]",
+        "Pollster | Pollster": "BMG Research[170]",
         "Client | Client": "The i Paper",
         "Area | Area": "GB",
         "Sample size | Sample size": "1508",
@@ -2952,7 +2969,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "21–22 Jun",
-        "Pollster | Pollster": "YouGov[170]",
+        "Pollster | Pollster": "YouGov[171]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2345",
@@ -2969,7 +2986,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "19–22 Jun",
-        "Pollster | Pollster": "More in Common[171][c]",
+        "Pollster | Pollster": "More in Common[172][c]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2993",
@@ -2986,7 +3003,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "19–22 Jun",
-        "Pollster | Pollster": "More in Common[172]",
+        "Pollster | Pollster": "More in Common[173]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2993",
@@ -3003,7 +3020,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "2–22 Jun",
-        "Pollster | Pollster": "YouGov[173]",
+        "Pollster | Pollster": "YouGov[174]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "19583",
@@ -3020,7 +3037,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "17–19 Jun",
-        "Pollster | Pollster": "Opinium[174]",
+        "Pollster | Pollster": "Opinium[175]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -3037,7 +3054,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "16–19 Jun",
-        "Pollster | Pollster": "JL Partners[175][c]",
+        "Pollster | Pollster": "JL Partners[176][c]",
         "Client | Client": "The Sun",
         "Area | Area": "GB",
         "Sample size | Sample size": "1946",
@@ -3071,7 +3088,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "17–18 Jun",
-        "Pollster | Pollster": "Find Out Now[176]",
+        "Pollster | Pollster": "Find Out Now[177]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2113",
@@ -3088,7 +3105,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "14–15 Jun",
-        "Pollster | Pollster": "YouGov[170]",
+        "Pollster | Pollster": "YouGov[171]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2308",
@@ -3105,7 +3122,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "12–15 Jun",
-        "Pollster | Pollster": "More in Common[177]",
+        "Pollster | Pollster": "More in Common[178]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2097",
@@ -3122,7 +3139,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "12–15 Jun",
-        "Pollster | Pollster": "Deltapoll[178]",
+        "Pollster | Pollster": "Deltapoll[179]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2035",
@@ -3139,7 +3156,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "11–15 Jun",
-        "Pollster | Pollster": "Survation[179]",
+        "Pollster | Pollster": "Survation[180]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1003",
@@ -3156,7 +3173,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "10–11 Jun",
-        "Pollster | Pollster": "Find Out Now[180]",
+        "Pollster | Pollster": "Find Out Now[181]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2113",
@@ -3173,7 +3190,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "5–9 Jun",
-        "Pollster | Pollster": "More in Common[181]",
+        "Pollster | Pollster": "More in Common[182]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2087",
@@ -3190,7 +3207,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "7–8 Jun",
-        "Pollster | Pollster": "YouGov[182]",
+        "Pollster | Pollster": "YouGov[183]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2267",
@@ -3207,7 +3224,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "31 May – 7 Jun",
-        "Pollster | Pollster": "Good Growth Foundation[183]",
+        "Pollster | Pollster": "Good Growth Foundation[184]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "4000",
@@ -3224,7 +3241,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "3–5 Jun",
-        "Pollster | Pollster": "Opinium[184]",
+        "Pollster | Pollster": "Opinium[185]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -3241,7 +3258,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "3–4 Jun",
-        "Pollster | Pollster": "Find Out Now[185]",
+        "Pollster | Pollster": "Find Out Now[186]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2940",
@@ -3258,7 +3275,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "31 May – 1 Jun",
-        "Pollster | Pollster": "YouGov[186]",
+        "Pollster | Pollster": "YouGov[187]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2342",
@@ -3275,7 +3292,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "29 May – 1 Jun",
-        "Pollster | Pollster": "More in Common[187]",
+        "Pollster | Pollster": "More in Common[188]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2211",
@@ -3292,7 +3309,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "29–31 May",
-        "Pollster | Pollster": "Freshwater Strategy[188]",
+        "Pollster | Pollster": "Freshwater Strategy[189]",
         "Client | Client": "City AM",
         "Area | Area": "GB",
         "Sample size | Sample size": "1237",
@@ -3309,7 +3326,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "26–28 May",
-        "Pollster | Pollster": "BMG Research[189]",
+        "Pollster | Pollster": "BMG Research[190]",
         "Client | Client": "The i Paper",
         "Area | Area": "GB",
         "Sample size | Sample size": "1511",
@@ -3326,7 +3343,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "27 May",
-        "Pollster | Pollster": "Find Out Now[190]",
+        "Pollster | Pollster": "Find Out Now[191]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2111",
@@ -3343,7 +3360,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25–26 May",
-        "Pollster | Pollster": "YouGov[191]",
+        "Pollster | Pollster": "YouGov[192]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2354",
@@ -3360,7 +3377,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "21–26 May",
-        "Pollster | Pollster": "Lord Ashcroft Polls[192][b][c]",
+        "Pollster | Pollster": "Lord Ashcroft Polls[193][b][c]",
         "Client | Client": "Mail on Sunday",
         "Area | Area": "GB",
         "Sample size | Sample size": "5263",
@@ -3377,7 +3394,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "22–25 May",
-        "Pollster | Pollster": "More in Common[193]",
+        "Pollster | Pollster": "More in Common[194]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2111",
@@ -3394,7 +3411,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "20–22 May",
-        "Pollster | Pollster": "Opinium[194]",
+        "Pollster | Pollster": "Opinium[195]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "1500",
@@ -3411,7 +3428,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "20–21 May",
-        "Pollster | Pollster": "Find Out Now[195]",
+        "Pollster | Pollster": "Find Out Now[196]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2773",
@@ -3428,7 +3445,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "14–21 May",
-        "Pollster | Pollster": "JL Partners[196][c]",
+        "Pollster | Pollster": "JL Partners[197][c]",
         "Client | Client": "The Sun",
         "Area | Area": "GB",
         "Sample size | Sample size": "1741",
@@ -3445,7 +3462,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "15–20 May",
-        "Pollster | Pollster": "Ipsos[197]",
+        "Pollster | Pollster": "Ipsos[198]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1137",
@@ -3479,7 +3496,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "15–19 May",
-        "Pollster | Pollster": "More in Common[198]",
+        "Pollster | Pollster": "More in Common[199]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2599",
@@ -3496,7 +3513,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "17–18 May",
-        "Pollster | Pollster": "YouGov[199]",
+        "Pollster | Pollster": "YouGov[200]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2356",
@@ -3513,7 +3530,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "15–18 May",
-        "Pollster | Pollster": "Deltapoll[200]",
+        "Pollster | Pollster": "Deltapoll[201]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1921",
@@ -3530,7 +3547,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "13–15 May",
-        "Pollster | Pollster": "Techne[201]",
+        "Pollster | Pollster": "Techne[202]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1639",
@@ -3547,7 +3564,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "5–14 May",
-        "Pollster | Pollster": "Trajectory Partnership[202]",
+        "Pollster | Pollster": "Trajectory Partnership[203]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1459",
@@ -3564,7 +3581,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "13 May",
-        "Pollster | Pollster": "Find Out Now[203]",
+        "Pollster | Pollster": "Find Out Now[204]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2922",
@@ -3581,7 +3598,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "9–12 May",
-        "Pollster | Pollster": "More in Common[204]",
+        "Pollster | Pollster": "More in Common[205]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "3070",
@@ -3598,7 +3615,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "10–11 May",
-        "Pollster | Pollster": "YouGov[205]",
+        "Pollster | Pollster": "YouGov[206]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2338",
@@ -3615,7 +3632,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "9–10 May",
-        "Pollster | Pollster": "Freshwater Strategy[206]",
+        "Pollster | Pollster": "Freshwater Strategy[207]",
         "Client | Client": "City AM",
         "Area | Area": "GB",
         "Sample size | Sample size": "1243",
@@ -3632,7 +3649,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "6–8 May",
-        "Pollster | Pollster": "Opinium[207]",
+        "Pollster | Pollster": "Opinium[208]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -3666,7 +3683,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "6 May",
-        "Pollster | Pollster": "Find Out Now[208]",
+        "Pollster | Pollster": "Find Out Now[209]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2035",
@@ -3683,7 +3700,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4–5 May",
-        "Pollster | Pollster": "YouGov[209]",
+        "Pollster | Pollster": "YouGov[210]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2377",
@@ -3700,7 +3717,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "1–4 May",
-        "Pollster | Pollster": "More in Common[210]",
+        "Pollster | Pollster": "More in Common[211]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2016",
@@ -3717,7 +3734,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "29 Apr – 1 May",
-        "Pollster | Pollster": "Opinium[211]",
+        "Pollster | Pollster": "Opinium[212]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2051",
@@ -3734,7 +3751,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "26 Apr – 1 May",
-        "Pollster | Pollster": "Deltapoll[212]",
+        "Pollster | Pollster": "Deltapoll[213]",
         "Client | Client": "The Mirror",
         "Area | Area": "GB",
         "Sample size | Sample size": "3353",
@@ -3751,7 +3768,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "29–30 Apr",
-        "Pollster | Pollster": "BMG Research[213]",
+        "Pollster | Pollster": "BMG Research[214]",
         "Client | Client": "The i Paper",
         "Area | Area": "GB",
         "Sample size | Sample size": "1521",
@@ -3768,7 +3785,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "29 Apr",
-        "Pollster | Pollster": "Find Out Now[214]",
+        "Pollster | Pollster": "Find Out Now[215]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "3005",
@@ -3785,7 +3802,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "26–27 Apr",
-        "Pollster | Pollster": "YouGov[215]",
+        "Pollster | Pollster": "YouGov[216]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2354",
@@ -3802,7 +3819,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "24–27 Apr",
-        "Pollster | Pollster": "More in Common[216]",
+        "Pollster | Pollster": "More in Common[217]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2041",
@@ -3819,7 +3836,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "23–27 Apr",
-        "Pollster | Pollster": "Lord Ashcroft Polls[217][b][c]",
+        "Pollster | Pollster": "Lord Ashcroft Polls[218][b][c]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "5094",
@@ -3836,7 +3853,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "22–24 Apr",
-        "Pollster | Pollster": "Techne[218]",
+        "Pollster | Pollster": "Techne[219]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1645",
@@ -3853,7 +3870,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "22–24 Apr",
-        "Pollster | Pollster": "Opinium[219]",
+        "Pollster | Pollster": "Opinium[220]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -3870,7 +3887,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "22–23 Apr",
-        "Pollster | Pollster": "Find Out Now[220]",
+        "Pollster | Pollster": "Find Out Now[221]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2656",
@@ -3887,7 +3904,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "19–20 Apr",
-        "Pollster | Pollster": "YouGov[221]",
+        "Pollster | Pollster": "YouGov[222]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2472",
@@ -3904,7 +3921,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "17–20 Apr",
-        "Pollster | Pollster": "More in Common[222]",
+        "Pollster | Pollster": "More in Common[223]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2235",
@@ -3921,7 +3938,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "15–17 Apr",
-        "Pollster | Pollster": "Opinium[223]",
+        "Pollster | Pollster": "Opinium[224]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2014",
@@ -3938,7 +3955,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "15–16 Apr",
-        "Pollster | Pollster": "Find Out Now[224]",
+        "Pollster | Pollster": "Find Out Now[225]",
         "Client | Client": "Restore Britain",
         "Area | Area": "GB",
         "Sample size | Sample size": "2284",
@@ -3955,7 +3972,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "7–16 Apr",
-        "Pollster | Pollster": "Trajectory Partnership[225][c]",
+        "Pollster | Pollster": "Trajectory Partnership[226][c]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1457",
@@ -3972,7 +3989,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "15 Apr",
-        "Pollster | Pollster": "Find Out Now[226]",
+        "Pollster | Pollster": "Find Out Now[227]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2032",
@@ -3989,7 +4006,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "9–15 Apr",
-        "Pollster | Pollster": "Ipsos[227]",
+        "Pollster | Pollster": "Ipsos[228]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1044",
@@ -4006,7 +4023,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "12–13 Apr",
-        "Pollster | Pollster": "YouGov[228]",
+        "Pollster | Pollster": "YouGov[229]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2367",
@@ -4023,7 +4040,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "10–13 Apr",
-        "Pollster | Pollster": "More in Common[229]",
+        "Pollster | Pollster": "More in Common[230]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2011",
@@ -4040,7 +4057,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "10–12 Apr",
-        "Pollster | Pollster": "Freshwater Strategy[230]",
+        "Pollster | Pollster": "Freshwater Strategy[231]",
         "Client | Client": "City AM",
         "Area | Area": "GB",
         "Sample size | Sample size": "1250",
@@ -4057,7 +4074,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "8–9 Apr",
-        "Pollster | Pollster": "JL Partners[231]",
+        "Pollster | Pollster": "JL Partners[232]",
         "Client | Client": "The Spectator",
         "Area | Area": "GB",
         "Sample size | Sample size": "3506",
@@ -4074,7 +4091,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "8 Apr",
-        "Pollster | Pollster": "Find Out Now[232]",
+        "Pollster | Pollster": "Find Out Now[233]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2869",
@@ -4091,7 +4108,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "6–7 Apr",
-        "Pollster | Pollster": "YouGov[233]",
+        "Pollster | Pollster": "YouGov[234]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2320",
@@ -4108,7 +4125,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "2–7 Apr",
-        "Pollster | Pollster": "More in Common[234]",
+        "Pollster | Pollster": "More in Common[235]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2009",
@@ -4125,7 +4142,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "27 Mar – 7 Apr",
-        "Pollster | Pollster": "Find Out Now/ Electoral Calculus[235] (MRP)",
+        "Pollster | Pollster": "Find Out Now/ Electoral Calculus[236] (MRP)",
         "Client | Client": "PLMR",
         "Area | Area": "GB",
         "Sample size | Sample size": "5599",
@@ -4142,7 +4159,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "1–2 Apr",
-        "Pollster | Pollster": "Find Out Now[236]",
+        "Pollster | Pollster": "Find Out Now[237]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2330",
@@ -4159,7 +4176,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "27 Mar – 1 Apr",
-        "Pollster | Pollster": "Good Growth Foundation[237]",
+        "Pollster | Pollster": "Good Growth Foundation[238]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2005",
@@ -4176,7 +4193,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "29–30 Mar",
-        "Pollster | Pollster": "YouGov[238]",
+        "Pollster | Pollster": "YouGov[239]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2368",
@@ -4193,7 +4210,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "28–30 Mar",
-        "Pollster | Pollster": "More in Common[239]",
+        "Pollster | Pollster": "More in Common[240]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2003",
@@ -4210,7 +4227,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "26–30 Mar",
-        "Pollster | Pollster": "Lord Ashcroft Polls[240][b][c]",
+        "Pollster | Pollster": "Lord Ashcroft Polls[241][b][c]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "5447",
@@ -4227,7 +4244,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "1–30 Mar",
-        "Pollster | Pollster": "More in Common (MRP)[241]",
+        "Pollster | Pollster": "More in Common (MRP)[242]",
         "Client | Client": "The Times",
         "Area | Area": "GB",
         "Sample size | Sample size": "15482",
@@ -4244,7 +4261,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "26–27 Mar",
-        "Pollster | Pollster": "Find Out Now[242]",
+        "Pollster | Pollster": "Find Out Now[243]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "3092",
@@ -4261,7 +4278,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25–26 Mar",
-        "Pollster | Pollster": "BMG Research[243]",
+        "Pollster | Pollster": "BMG Research[244]",
         "Client | Client": "The i Paper",
         "Area | Area": "GB",
         "Sample size | Sample size": "1507",
@@ -4278,7 +4295,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25 Mar",
-        "Pollster | Pollster": "Find Out Now[244]",
+        "Pollster | Pollster": "Find Out Now[245]",
         "Client | Client": "Restore Britain",
         "Area | Area": "GB",
         "Sample size | Sample size": "2948",
@@ -4295,7 +4312,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "22–23 Mar",
-        "Pollster | Pollster": "YouGov[245]",
+        "Pollster | Pollster": "YouGov[246]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2435",
@@ -4312,7 +4329,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "20–23 Mar",
-        "Pollster | Pollster": "Verian[246]",
+        "Pollster | Pollster": "Verian[247]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1236",
@@ -4329,7 +4346,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "20–22 Mar",
-        "Pollster | Pollster": "More in Common[247]",
+        "Pollster | Pollster": "More in Common[248]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2408",
@@ -4363,7 +4380,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "18–20 Mar",
-        "Pollster | Pollster": "Opinium[248]",
+        "Pollster | Pollster": "Opinium[249]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -4380,7 +4397,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "18 Mar",
-        "Pollster | Pollster": "Find Out Now[249]",
+        "Pollster | Pollster": "Find Out Now[250]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2549",
@@ -4397,7 +4414,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "15–16 Mar",
-        "Pollster | Pollster": "YouGov[250]",
+        "Pollster | Pollster": "YouGov[251]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2329",
@@ -4414,7 +4431,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "13–16 Mar",
-        "Pollster | Pollster": "More in Common[251]",
+        "Pollster | Pollster": "More in Common[252]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2402",
@@ -4431,7 +4448,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "10–12 Mar",
-        "Pollster | Pollster": "Techne[252]",
+        "Pollster | Pollster": "Techne[253]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1639",
@@ -4448,7 +4465,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "11 Mar",
-        "Pollster | Pollster": "Find Out Now[253]",
+        "Pollster | Pollster": "Find Out Now[254]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2793",
@@ -4465,7 +4482,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "5–11 Mar",
-        "Pollster | Pollster": "Ipsos[254]",
+        "Pollster | Pollster": "Ipsos[255]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1062",
@@ -4482,7 +4499,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "3–11 Mar",
-        "Pollster | Pollster": "Trajectory Partnership[255][c]",
+        "Pollster | Pollster": "Trajectory Partnership[256][c]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1456",
@@ -4499,7 +4516,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "9–10 Mar",
-        "Pollster | Pollster": "YouGov[256]",
+        "Pollster | Pollster": "YouGov[257]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2246",
@@ -4516,7 +4533,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "6–9 Mar",
-        "Pollster | Pollster": "More in Common[257]",
+        "Pollster | Pollster": "More in Common[258]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2112",
@@ -4533,7 +4550,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "5–6 Mar",
-        "Pollster | Pollster": "Convergent Opinion[258]",
+        "Pollster | Pollster": "Convergent Opinion[259]",
         "Client | Client": "Meliore",
         "Area | Area": "GB",
         "Sample size | Sample size": "2189",
@@ -4550,7 +4567,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4–6 Mar",
-        "Pollster | Pollster": "Opinium[259]",
+        "Pollster | Pollster": "Opinium[260]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -4567,7 +4584,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4–6 Mar",
-        "Pollster | Pollster": "Find Out Now[260]",
+        "Pollster | Pollster": "Find Out Now[261]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2548",
@@ -4584,7 +4601,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "5 Mar",
-        "Pollster | Pollster": "Survation[261][262]",
+        "Pollster | Pollster": "Survation[262][263]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1045",
@@ -4601,7 +4618,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4–5 Mar",
-        "Pollster | Pollster": "BMG Research[263]",
+        "Pollster | Pollster": "BMG Research[264]",
         "Client | Client": "The i Paper",
         "Area | Area": "GB",
         "Sample size | Sample size": "1503",
@@ -4618,7 +4635,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "2–5 Mar",
-        "Pollster | Pollster": "JL Partners[264][c]",
+        "Pollster | Pollster": "JL Partners[265][c]",
         "Client | Client": "The Sun",
         "Area | Area": "GB",
         "Sample size | Sample size": "2573",
@@ -4635,7 +4652,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "1–2 Mar",
-        "Pollster | Pollster": "YouGov[265]",
+        "Pollster | Pollster": "YouGov[266]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2073",
@@ -4652,7 +4669,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "27 Feb – 2 Mar",
-        "Pollster | Pollster": "More in Common[266]",
+        "Pollster | Pollster": "More in Common[267]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2010",
@@ -4669,7 +4686,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "27 Feb – 1 Mar",
-        "Pollster | Pollster": "Freshwater Strategy[267]",
+        "Pollster | Pollster": "Freshwater Strategy[268]",
         "Client | Client": "City AM",
         "Area | Area": "GB",
         "Sample size | Sample size": "1221",
@@ -4686,7 +4703,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "27 Feb – 1 Mar",
-        "Pollster | Pollster": "Convergent Opinion[268]",
+        "Pollster | Pollster": "Convergent Opinion[269]",
         "Client | Client": "Persuasion UK",
         "Area | Area": "GB",
         "Sample size | Sample size": "4988",
@@ -4703,7 +4720,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25–27 Feb",
-        "Pollster | Pollster": "Opinium[269][c]",
+        "Pollster | Pollster": "Opinium[270][c]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -4737,7 +4754,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25 Feb",
-        "Pollster | Pollster": "Find Out Now[270]",
+        "Pollster | Pollster": "Find Out Now[271]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2442",
@@ -4754,7 +4771,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "22–23 Feb",
-        "Pollster | Pollster": "YouGov[271]",
+        "Pollster | Pollster": "YouGov[272]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2325",
@@ -4771,7 +4788,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "20–23 Feb",
-        "Pollster | Pollster": "More in Common[272]",
+        "Pollster | Pollster": "More in Common[273]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2015",
@@ -4788,7 +4805,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "19–23 Feb",
-        "Pollster | Pollster": "Lord Ashcroft Polls[273][b][c]",
+        "Pollster | Pollster": "Lord Ashcroft Polls[274][b][c]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "5576",
@@ -4805,7 +4822,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "18 Feb",
-        "Pollster | Pollster": "Find Out Now[274]",
+        "Pollster | Pollster": "Find Out Now[275]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2178",
@@ -4822,7 +4839,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "13–17 Feb",
-        "Pollster | Pollster": "More in Common[275]",
+        "Pollster | Pollster": "More in Common[276]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2108",
@@ -4839,7 +4856,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "15–16 Feb",
-        "Pollster | Pollster": "YouGov[276]",
+        "Pollster | Pollster": "YouGov[277]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2384",
@@ -4856,7 +4873,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "13–16 Feb",
-        "Pollster | Pollster": "Good Growth Foundation[277]",
+        "Pollster | Pollster": "Good Growth Foundation[278]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2000",
@@ -4873,7 +4890,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "11–12 Feb",
-        "Pollster | Pollster": "Techne[278]",
+        "Pollster | Pollster": "Techne[279]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1644",
@@ -4890,7 +4907,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4–12 Feb",
-        "Pollster | Pollster": "Trajectory Partnership[279][c]",
+        "Pollster | Pollster": "Trajectory Partnership[280][c]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1456",
@@ -4907,7 +4924,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4–12 Feb",
-        "Pollster | Pollster": "JL Partners[280][c]",
+        "Pollster | Pollster": "JL Partners[281][c]",
         "Client | Client": "The Sun",
         "Area | Area": "GB",
         "Sample size | Sample size": "2006",
@@ -4924,7 +4941,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "11 Feb",
-        "Pollster | Pollster": "Find Out Now[281]",
+        "Pollster | Pollster": "Find Out Now[282]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1394",
@@ -4941,7 +4958,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "6–10 Feb",
-        "Pollster | Pollster": "More in Common[282]",
+        "Pollster | Pollster": "More in Common[283]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2035",
@@ -4958,7 +4975,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "8–9 Feb",
-        "Pollster | Pollster": "YouGov[283]",
+        "Pollster | Pollster": "YouGov[284]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2466",
@@ -4975,7 +4992,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4–6 Feb",
-        "Pollster | Pollster": "Opinium[284][c]",
+        "Pollster | Pollster": "Opinium[285][c]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2054",
@@ -4992,7 +5009,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4 Feb",
-        "Pollster | Pollster": "Find Out Now[285]",
+        "Pollster | Pollster": "Find Out Now[286]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2264",
@@ -5009,7 +5026,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "1–2 Feb",
-        "Pollster | Pollster": "YouGov[286]",
+        "Pollster | Pollster": "YouGov[287]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2330",
@@ -5026,7 +5043,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "31 Jan – 2 Feb",
-        "Pollster | Pollster": "More in Common[287]",
+        "Pollster | Pollster": "More in Common[288]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2005",
@@ -5043,7 +5060,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "30 Jan – 1 Feb",
-        "Pollster | Pollster": "Freshwater Strategy[288]",
+        "Pollster | Pollster": "Freshwater Strategy[289]",
         "Client | Client": "City AM",
         "Area | Area": "GB",
         "Sample size | Sample size": "1250",
@@ -5060,7 +5077,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "28–29 Jan",
-        "Pollster | Pollster": "BMG Research[289]",
+        "Pollster | Pollster": "BMG Research[290]",
         "Client | Client": "The i Paper",
         "Area | Area": "GB",
         "Sample size | Sample size": "1513",
@@ -5077,7 +5094,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "28–29 Jan",
-        "Pollster | Pollster": "Survation[290]",
+        "Pollster | Pollster": "Survation[291]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1016",
@@ -5094,7 +5111,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "28 Jan",
-        "Pollster | Pollster": "Find Out Now[291]",
+        "Pollster | Pollster": "Find Out Now[292]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1799",
@@ -5111,7 +5128,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "22–27 Jan",
-        "Pollster | Pollster": "Ipsos[292]",
+        "Pollster | Pollster": "Ipsos[293]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1104",
@@ -5128,7 +5145,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "25–26 Jan",
-        "Pollster | Pollster": "YouGov[293]",
+        "Pollster | Pollster": "YouGov[294]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2429",
@@ -5145,7 +5162,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "23–25 Jan",
-        "Pollster | Pollster": "More in Common[294]",
+        "Pollster | Pollster": "More in Common[295]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2016",
@@ -5162,7 +5179,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "21–23 Jan",
-        "Pollster | Pollster": "Opinium[295]",
+        "Pollster | Pollster": "Opinium[296]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -5179,7 +5196,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "21 Jan",
-        "Pollster | Pollster": "Find Out Now[296]",
+        "Pollster | Pollster": "Find Out Now[297]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1385",
@@ -5196,7 +5213,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "18–19 Jan",
-        "Pollster | Pollster": "YouGov[297]",
+        "Pollster | Pollster": "YouGov[298]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2335",
@@ -5213,7 +5230,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "16–19 Jan",
-        "Pollster | Pollster": "Focaldata[298]",
+        "Pollster | Pollster": "Focaldata[299]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1585",
@@ -5230,7 +5247,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "16–19 Jan",
-        "Pollster | Pollster": "More in Common[299]",
+        "Pollster | Pollster": "More in Common[300]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2007",
@@ -5247,7 +5264,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "15–19 Jan",
-        "Pollster | Pollster": "Lord Ashcroft Polls[300][b][c]",
+        "Pollster | Pollster": "Lord Ashcroft Polls[301][b][c]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "5448",
@@ -5264,7 +5281,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "14–15 Jan",
-        "Pollster | Pollster": "Techne[301]",
+        "Pollster | Pollster": "Techne[302]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1636",
@@ -5281,7 +5298,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "14 Jan",
-        "Pollster | Pollster": "Find Out Now[302]",
+        "Pollster | Pollster": "Find Out Now[303]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "1592",
@@ -5298,7 +5315,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "10–14 Jan",
-        "Pollster | Pollster": "Survation[303]",
+        "Pollster | Pollster": "Survation[304]",
         "Client | Client": "",
         "Area | Area": "UK",
         "Sample size | Sample size": "1616",
@@ -5315,7 +5332,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "10–13 Jan",
-        "Pollster | Pollster": "More in Common[304]",
+        "Pollster | Pollster": "More in Common[305]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2036",
@@ -5332,7 +5349,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "11–12 Jan",
-        "Pollster | Pollster": "YouGov[305]",
+        "Pollster | Pollster": "YouGov[306]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2259",
@@ -5349,7 +5366,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "9–11 Jan",
-        "Pollster | Pollster": "Freshwater Strategy[306]",
+        "Pollster | Pollster": "Freshwater Strategy[307]",
         "Client | Client": "City AM",
         "Area | Area": "GB",
         "Sample size | Sample size": "1250",
@@ -5366,7 +5383,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "7–9 Jan",
-        "Pollster | Pollster": "Opinium[307]",
+        "Pollster | Pollster": "Opinium[308]",
         "Client | Client": "The Observer",
         "Area | Area": "GB",
         "Sample size | Sample size": "2050",
@@ -5383,7 +5400,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "14 Dec – 9 Jan",
-        "Pollster | Pollster": "YouGov[308]",
+        "Pollster | Pollster": "YouGov[309]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "17230",
@@ -5400,7 +5417,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "7–8 Jan",
-        "Pollster | Pollster": "Find Out Now[309]",
+        "Pollster | Pollster": "Find Out Now[310]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2422",
@@ -5417,7 +5434,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "4–5 Jan",
-        "Pollster | Pollster": "YouGov[310]",
+        "Pollster | Pollster": "YouGov[311]",
         "Client | Client": "The Times/Sky News",
         "Area | Area": "GB",
         "Sample size | Sample size": "2343",
@@ -5434,7 +5451,7 @@
       },
       {
         "Date(s) conducted | Date(s) conducted": "2–5 Jan",
-        "Pollster | Pollster": "More in Common[311]",
+        "Pollster | Pollster": "More in Common[312]",
         "Client | Client": "",
         "Area | Area": "GB",
         "Sample size | Sample size": "2021",
@@ -5450,7 +5467,7 @@
         "Lead | Lead": "8"
       }
     ],
-    "row_count": 319
+    "row_count": 320
   },
   "notes": []
 }
